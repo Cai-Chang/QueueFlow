@@ -1,0 +1,26 @@
+# Package / Archive
+*.zip
+*.tar.gz
+*.rar
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# logs
+logs/
+*.log
+
+# Claude Code
+.claude/
