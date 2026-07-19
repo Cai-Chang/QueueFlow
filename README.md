@@ -1,6 +1,6 @@
 # QueueFlow 智能预约排队调度平台
 
-QueueFlow 是一个面向 Java 后端开发面试的 Spring Boot 实战项目，业务场景类似医院挂号、政务窗口、场馆预约、课程预约等。
+QueueFlow 是一个面向 Java 后端开发的 Spring Boot 实战项目，业务场景类似医院挂号、政务窗口、场馆预约、课程预约等。
 
 项目核心目标是展示完整后端能力：登录认证、角色权限、资源管理、时间段管理、并发预约、候补排队、自动补位、异步消息、通知、Redis 缓存、限流、操作日志和 Docker 本地环境。
 
@@ -189,29 +189,4 @@ $userToken = $userLogin.data.token
 8. 用户 B 自动获得预约
 9. 用户 B 收到 WAITLIST_PROMOTED 通知
 10. 查看 operation_log 操作日志
-```
-
-## 面试讲解重点
-
-```text
-使用 JWT + Spring Security 实现认证授权
-使用 MySQL 唯一索引防止重复预约
-使用 available_count + version 乐观锁防止超卖
-使用 Redis 缓存资源和时间段查询
-使用 RabbitMQ 解耦取消预约和候补补位
-使用 Redis 计数器实现接口限流
-使用 AOP 实现操作日志
-使用 Docker Compose 管理本地依赖
-```
-
-更详细的面试材料见：
-
-```text
-docs/08-interview/resume-and-interview.md
-```
-
-开发过程记录见：
-
-```text
-docs/05-development/current-progress-guide.md
 ```
